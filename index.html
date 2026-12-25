@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0a13">
+  <meta name="description" content="Aether Launcher is a Windows desktop launcher for Minecraft: Java Edition, built to make profiles and modded setups easier to manage.">
+  <title>Aether Launcher — Minecraft, your way</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0c0a13;--panel:#14111e;--panel-2:#1b1727;--line:#30283e;--text:#f7f2ff;--muted:#b7aec7;--purple:#a56bff;--purple-2:#7643dc;--mint:#83e3bd;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 84% 2%,#342050 0,transparent 35rem),radial-gradient(ellipse at 0 40%,#20172c 0,transparent 30rem),var(--bg);color:var(--text);font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6}a{color:inherit} .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .top{display:flex;align-items:center;justify-content:space-between;padding:25px 0;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #a56bff88;border-radius:14px;background:linear-gradient(145deg,#38204f,#171321);color:#c79fff;font-size:27px;font-weight:850;box-shadow:0 0 30px #a56bff20}.brand-name{font-weight:750;letter-spacing:.01em}.brand-name small{display:block;color:var(--muted);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}.nav{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:14px}.nav a{text-decoration:none}.nav a:hover{color:var(--text)}.nav .pill{padding:9px 14px;border:1px solid #a56bff66;border-radius:999px;color:#dcc5ff;background:#a56bff12}
+    .hero{padding:88px 0 78px;max-width:790px}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #ffffff17;border-radius:999px;background:#ffffff08;color:#d7c1ff;font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px #83e3bd88}.hero h1{margin:24px 0 18px;font-size:clamp(42px,8vw,78px);line-height:1.02;letter-spacing:-.055em}.hero h1 em{font-style:normal;color:#c59aff}.lead{max-width:650px;margin:0;color:#d0c8dc;font-size:clamp(17px,2.4vw,21px)}.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.tag{padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#ffffff06;color:var(--muted);font-size:13px}.tag strong{color:var(--text);font-weight:650}
+    .section{padding:62px 0;border-top:1px solid #ffffff12}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:25px}.kicker{color:#c398ff;font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}.section h2{margin:7px 0 0;font-size:clamp(27px,4vw,40px);line-height:1.15;letter-spacing:-.035em}.section-intro{max-width:540px;color:var(--muted);margin:10px 0 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#1a1625,#12101a)}.icon{display:grid;place-items:center;width:40px;height:40px;margin-bottom:20px;border-radius:13px;background:#a56bff18;color:#c398ff;font-size:19px}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .api-panel{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;padding:27px;border:1px solid #8052b866;border-radius:20px;background:linear-gradient(120deg,#21172e,#15111e 65%);box-shadow:0 18px 60px #0003}.api-panel h3{margin:5px 0 10px;font-size:23px}.api-panel p{margin:0;color:#c7bdd4}.api-list{display:grid;gap:12px;align-content:center}.api-item{display:flex;gap:11px;color:#e6dff0;font-size:14px}.check{flex:0 0 20px;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#83e3bd16;color:var(--mint);font-size:12px;font-weight:800}
+    .status{display:flex;align-items:center;gap:14px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#ffffff05}.status-icon{flex:0 0 38px;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#a56bff18;color:#c398ff}.status p{margin:2px 0 0;color:var(--muted);font-size:14px}.status strong{font-size:14px}
+    footer{padding:27px 0 38px;border-top:1px solid #ffffff12;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot-links{display:flex;gap:18px}.foot a{text-decoration:none}.foot a:hover{color:var(--text)}
+    @media(max-width:760px){.hero{padding:65px 0 56px}.grid{grid-template-columns:1fr}.api-panel{grid-template-columns:1fr}.section-head{display:block}.nav{gap:13px}.nav a:not(.pill){display:none}.foot{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#top" aria-label="Aether Launcher home"><span class="mark">A</span><span class="brand-name">Aether<small>Minecraft Launcher</small></span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#features">Features</a><a href="#curseforge">CurseForge API</a><a href="privacy.html" class="pill">Privacy</a></nav>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero">
+      <span class="eyebrow"><span class="dot"></span> In development · Windows</span>
+      <h1>Minecraft, <em>your way.</em></h1>
+      <p class="lead">Aether Launcher is a desktop launcher for Minecraft: Java Edition. Create separate game profiles, choose a version, and keep each modded setup organized in one place.</p>
+      <div class="hero-meta"><span class="tag"><strong>Version</strong> 0.6.0</span><span class="tag"><strong>Platform</strong> Windows x64</span><span class="tag"><strong>Game</strong> Minecraft: Java Edition</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head"><div><span class="kicker">Project scope</span><h2>One launcher, separate worlds.</h2></div><p class="section-intro">Aether keeps profiles independent so versions, settings, saves, and mods stay with the setup they belong to.</p></div>
+      <div class="grid">
+        <article class="card"><span class="icon" aria-hidden="true">▦</span><h3>Independent profiles</h3><p>Create separate Minecraft profiles and manage their game files, saves, settings, and installed mods independently.</p></article>
+        <article class="card"><span class="icon" aria-hidden="true">✦</span><h3>Mod discovery</h3><p>Browse mod catalogs, filter compatible projects, and install selected files into the profile you choose.</p></article>
+        <article class="card"><span class="icon" aria-hidden="true">◈</span><h3>In-game companion</h3><p>A small Fabric client interface adds an optional HUD and an Aether panel inside supported Minecraft profiles.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="curseforge">
+      <div class="api-panel">
+        <div><span class="kicker">CurseForge integration</span><h3>Built around user-selected mods.</h3><p>Aether uses the CurseForge API to search projects and compatible files for the selected Minecraft version and mod loader. The player chooses what to install, and the file is downloaded to that player's local game profile. Aether does not host or mirror CurseForge mod files.</p></div>
+        <div class="api-list"><div class="api-item"><span class="check">✓</span><span>Search and browse requests are made from the launcher.</span></div><div class="api-item"><span class="check">✓</span><span>Installation starts only after the player selects a file.</span></div><div class="api-item"><span class="check">✓</span><span>Modrinth is available as a separate catalog.</span></div><div class="api-item"><span class="check">✓</span><span>CurseForge API access is being requested for this project.</span></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><span class="kicker">Development</span><h2>Early, functional, evolving.</h2></div><p class="section-intro">Aether Launcher is currently a personal development project. The public project page contains product information; launcher source code is not included here.</p></div>
+      <div class="status"><span class="status-icon" aria-hidden="true">↗</span><div><strong>Current release: 0.6.0</strong><p>Windows x64 · Tauri 2 · Rust · React · TypeScript</p></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 Aether Launcher · Independent community project</span><div class="foot-links"><a href="privacy.html">Privacy policy</a><a href="#curseforge">CurseForge API use</a></div></div><div class="wrap" style="margin-top:12px">Minecraft is a trademark of Microsoft. Aether Launcher is an independent project and is not affiliated with or endorsed by Microsoft or Mojang.</div></footer>
+</body>
+</html>
